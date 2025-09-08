@@ -5,6 +5,7 @@ Welcome to the RADIO wiki!
 * Mobile radios
 * HF radios
 
+## "What Ham Radio Should I buy" Isn't the first question to ask.
 ![image](http://i.ytimg.com/vi/lssnwwWPvqc/sddefault.jpg)
 - https://www.youtube.com/watch?v=lssnwwWPvqc
 
