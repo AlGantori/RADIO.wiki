@@ -1,5 +1,9 @@
 Welcome to the RADIO wiki!
 
+## The ultimate goals
+- Freedom of your hands no having to grab the radio to talk
+- Clarity of the audio received/transmitted so you don't have to repeat at times what you said.
+
 ## 
 * HH radios
 * Mobile radios
@@ -19,3 +23,6 @@ Welcome to the RADIO wiki!
 ## Repeater Book
 
 * https://www.repeaterbook.com/
+
+
+
