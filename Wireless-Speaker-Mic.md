@@ -8,7 +8,7 @@
 - Review says excellent audio quality
 
 
-<img width="1518" height="1182" alt="image" src="https://github.com/user-attachments/assets/e65a0f64-392f-4f29-a1cb-4a79a4e64d77" />
+<img alt="image" src="https://github.com/user-attachments/assets/e65a0f64-392f-4f29-a1cb-4a79a4e64d77" />
 
 - https://www.amazon.com/dp/B0D9QLQNDY
 - Not water resistant :(
