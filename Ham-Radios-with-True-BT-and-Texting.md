@@ -1,4 +1,7 @@
 
+- A lot of the advertised radios with GPS are poor, you need buy the expensive ones to get thru GPS coordinated with your phone mapping and texting.
+
+
 <img alt="image" src="https://github.com/user-attachments/assets/b2f80cee-1926-4260-b4a3-904a067067f2" />
 
 
