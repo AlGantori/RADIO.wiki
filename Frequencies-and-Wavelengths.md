@@ -9,7 +9,7 @@
 <img alt="image" src="https://github.com/user-attachments/assets/9f8021b1-2af0-4064-b70d-74e0822c42f4" />
 
 
-The 70-centimeter amateur radio band is not the entire 400-520 MHz range (that's the tuning range of many radios), but rather a specific segment within it. In the US, this band is 420 MHz to 450 MHz.
+The 70-centimeter amateur radio band is **not **the entire 400-520 MHz range (that's the tuning range of many radios), but rather a specific segment within it. In the US, this band is **420 MHz to 450 MHz**.
 
 Let's use a frequency from the middle of that official band, for example, 435 MHz:
 
