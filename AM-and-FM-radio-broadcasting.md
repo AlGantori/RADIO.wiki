@@ -1,3 +1,9 @@
+FM
+* **88 MHz to 108 MHz** (Megahertz)
+
+AM 
+* **535 kHz to 1705 kHz** (kilohertz)
+
 ## FM radio broadcasting
 
 ### FM Radio Frequency Range
