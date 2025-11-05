@@ -1,8 +1,8 @@
 FM
-* **88 MHz to 108 MHz** (Megahertz)  **3.41 meters** to **2.78 meters**
+* **88 MHz to 108 MHz** (Megahertz) wavelengths **3.41 meters** to **2.78 meters**
 
 AM 
-* **535 kHz to 1705 kHz** (kilohertz)  **561 meters** to  **176 meters**
+* **535 kHz to 1705 kHz** (kilohertz) wavelengths **561 meters** to  **176 meters**
 
 ## FM radio broadcasting
 
