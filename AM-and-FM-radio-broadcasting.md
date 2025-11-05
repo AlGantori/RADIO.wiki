@@ -1,45 +1,38 @@
 ## FM radio broadcasting
 
- the frequency range varies slightly depending on the country.
-
-### United States
-
-In the United States, the FM broadcast band is:
-
-* **88 MHz to 108 MHz** (Megahertz)
-
-This range is part of the VHF (Very High Frequency) spectrum. You'll notice that station numbers, like "97.5 FM," correspond directly to their frequency in megahertz.
-
-### International Ranges
-
-While the 88-108 MHz band is the most common worldwide, other ranges are also used:
-
-* **Japan:** Uses **76 MHz to 95 MHz**.
-* **Eastern Europe / Russia:** Some countries still use the older **65 MHz to 74 MHz** band, though many have transitioned to the 88-108 MHz standard.
-
-FM Radio Frequency Range
+### FM Radio Frequency Range
 
 In the United States and most of the world, the FM (Frequency Modulation) broadcast band covers the following frequencies:
 
-    88 MHz to 108 MHz (Megahertz)
+* **88 MHz to 108 MHz** (Megahertz)
 
 This range is part of the VHF (Very High Frequency) spectrum.
 
-(Note: Some countries have different allocations. For example, Japan uses 76 MHz to 95 MHz, and some Eastern European countries use the 65 MHz to 74 MHz band.)
+*(Note: Some countries have different allocations. For example, Japan uses 76 MHz to 95 MHz, and some Eastern European / Russia countries use the 65 MHz to 74 MHz band.)*
 
-Wavelength Range
+This range is part of the VHF (Very High Frequency) spectrum. You'll notice that station numbers, like "97.5 FM," correspond directly to their frequency in megahertz.
+
+
+
+### Wavelength Range
 
 The wavelength of a radio signal is inversely related to its frequency—the higher the frequency, the shorter the wavelength.
 
-The formula to calculate the approximate wavelength is: Wavelength (in meters)=300/Frequency (in MHz)
+The formula to calculate the approximate wavelength is:
+$\text{Wavelength (in meters)} = 300 / \text{Frequency (in MHz)}$
 
 Using this formula for the 88-108 MHz band, we get:
 
-    For the low end (88 MHz): 300/88 MHz≈ 3.41 meters (about 11.2 feet)
+* **For the low end (88 MHz):**
+    $300 / 88 \text{ MHz} \approx$ **3.41 meters** (about 11.2 feet)
 
-    For the high end (108 MHz): 300/108 MHz≈ 2.78 meters (about 9.1 feet)
+* **For the high end (108 MHz):**
+    $300 / 108 \text{ MHz} \approx$ **2.78 meters** (about 9.1 feet)
 
-Therefore, the FM radio band's wavelengths range from approximately 2.78 meters to 3.41 meters. This is why the VHF spectrum, which includes the FM band, is sometimes broadly referred to as the "meter band."
+Therefore, the FM radio band's wavelengths range from approximately **2.78 meters to 3.41 meters**. This is why the VHF spectrum, which includes the FM band, is sometimes broadly referred to as the "meter band."
+
+
+
 
 ***
 
