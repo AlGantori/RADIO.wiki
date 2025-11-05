@@ -6,7 +6,8 @@
 
 ## Wavelength in m = Frequency in Hz / Speed of Light in m/s 
 
-<img alt="image" src="https://github.com/user-attachments/assets/9f8021b1-2af0-4064-b70d-74e0822c42f4" />
+<img  alt="image" src="https://github.com/user-attachments/assets/4bcf1e29-20c7-4df2-bdc3-01e2a697d346" />
+
 
 
 ## 70cm Band
