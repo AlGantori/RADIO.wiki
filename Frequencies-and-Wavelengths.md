@@ -35,4 +35,3 @@ This same naming convention applies to most other amateur radio bands, such as:
     6-Meter Band: ≈50−54 MHz
 
 
-
