@@ -44,8 +44,6 @@ Therefore, the FM radio band's wavelengths range from approximately **2.78 meter
 
 ## AM radio broadcasting
 
-Here is the information on AM radio broadcasting frequencies and their corresponding wavelengths.
-
 ### AM Radio Frequency Range
 
 In the United States, the AM (Amplitude Modulation) broadcast band covers the following frequencies:
