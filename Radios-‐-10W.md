@@ -1,5 +1,9 @@
 
 <img alt="image" src="https://github.com/user-attachments/assets/2a971937-d217-4382-a88a-ee237f17e1f6" />
 
-
 - https://www.amazon.com/RT-950-PRO-Handheld-Bluetooth-Programming/dp/B0FP4WHY4Q
+
+
+
+<img alt="image" src="https://github.com/user-attachments/assets/8a89cbfe-bc64-495f-b194-7d834c0f5c82" />
+- https://www.amazon.com/dp/B0FQTPL6NL
