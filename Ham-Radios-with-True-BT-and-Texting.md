@@ -7,6 +7,12 @@
 - Texting
 - BT headset supported
 
+***
+
+<img alt="image" src="https://github.com/user-attachments/assets/c1bf8290-484f-44e0-b72d-29e0f3151ac6" />
+
+- https://tidradio.com/products/td-h9-10w-bluetooth-aprs-radio-handheld?srsltid=AfmBOoq-34EoVF7-aCKjoa_rbc6tFUNPJ-vtQblKJpuQnyfGZt2k1Btm
+
 *** 
 
 <img alt="image" src="https://github.com/user-attachments/assets/b2f80cee-1926-4260-b4a3-904a067067f2" />
