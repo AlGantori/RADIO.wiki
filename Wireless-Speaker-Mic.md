@@ -10,7 +10,7 @@
 
 ***
 
-## ABREE
+## ABBREE
 
 <img alt="image" src="https://github.com/user-attachments/assets/e65a0f64-392f-4f29-a1cb-4a79a4e64d77" />
 
@@ -27,7 +27,10 @@
 
 - https://www.amazon.com/SAMCOM-Wireless-Earpiece-Hands-Free-Microphone/dp/B0D6BN9FWV
 
+***
+# Open Ear - Bone Conduction
 
+## ?
 <img  alt="image" src="https://github.com/user-attachments/assets/9d8ce789-c2e9-4103-80b8-95da7b78b3d7" />
 
 - https://www.amazon.com/eEAR-BC-HPH-001-Conduction-amplifier-technology-headphones/dp/B0DK5L3VM5
