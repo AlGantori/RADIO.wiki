@@ -11,6 +11,10 @@
 - Requires Bluetooth pairing with your phone
 - waterproof IP54
 - Review says excellent audio quality
+- Compatible only with BTECH radios
+
+<img alt="image" src="https://github.com/user-attachments/assets/e1cf6ec9-229c-4113-9add-869ac9f03e23" />
+
 
 ***
 
