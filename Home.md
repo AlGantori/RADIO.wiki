@@ -1,8 +1,8 @@
 Welcome to the RADIO wiki!
 
-## The ultimate goals
-- Freedom of your hands no having to grab the radio to talk
-- Clarity of the audio received/transmitted so you don't have to repeat at times what you said.
+## The ultimate goals while hunting
+- Freedom of your hands: not having to grab the radio to talk
+- Clarity of the audio received/transmitted so you don't have to repeat transmissions.
 
 ## 
 * HH radios
