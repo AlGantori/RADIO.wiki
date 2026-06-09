@@ -4,6 +4,6 @@
 - https://www.amazon.com/dp/B0DSPSRVBH
 
 
-<img width="1482" height="1113" alt="image" src="https://github.com/user-attachments/assets/e17d9485-1ce9-4e07-922b-d1a35629733b" />
+<img alt="image" src="https://github.com/user-attachments/assets/e17d9485-1ce9-4e07-922b-d1a35629733b" />
 
 - https://www.amazon.com/dp/B0FRLZ4ND8
