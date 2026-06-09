@@ -55,3 +55,7 @@
 <img alt="image" src="https://github.com/user-attachments/assets/5ce3ce2f-4bb3-499a-a8d7-479d4a577308" />
 
 - https://www.amazon.com/dp/B0FNBFZ74X
+
+<img alt="image" src="https://github.com/user-attachments/assets/f760b3a2-4c94-4b9e-9a59-0dc97978dcc2" />
+
+- https://www.amazon.com/Military-Adjustable-Receiver-Surveillance-Accessories/dp/B09Y8PRMQF
