@@ -1,13 +1,16 @@
 
-# Headset
+- ?
 
 ***
-# Open Ear - Bone Conduction
+# Headset 
 
-## ?
+## Open Ear - Bone Conduction
 <img  alt="image" src="https://github.com/user-attachments/assets/9d8ce789-c2e9-4103-80b8-95da7b78b3d7" />
 
 - https://www.amazon.com/eEAR-BC-HPH-001-Conduction-amplifier-technology-headphones/dp/B0DK5L3VM5
+
+***
+# Earpiece
 
 
 ## ??
@@ -22,8 +25,6 @@
 
 - https://www.amazon.com/dp/B0FNBFZ74X
 
-
-# Earpiece
 
 
 <img alt="image" src="https://github.com/user-attachments/assets/12dedbe9-9fef-4d99-b89f-c205c4218ca7" />
