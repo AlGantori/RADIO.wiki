@@ -36,7 +36,10 @@
 ***
 
 # Videos
+- https://www.youtube.com/watch?v=FOAlqabMxY0
+- https://www.youtube.com/watch?v=0eLXJfNuCB0
+- https://www.youtube.com/watch?v=XSts06YTaLo
+- https://www.youtube.com/watch?v=-pXbNJrYffI
 - https://www.youtube.com/shorts/FXXS5tsMZ6g
 - https://www.youtube.com/watch?v=IxlEqL42r7Q
-
 
