@@ -61,7 +61,11 @@
 
 
 
-<img width="1592" height="1262" alt="image" src="https://github.com/user-attachments/assets/12dedbe9-9fef-4d99-b89f-c205c4218ca7" />
+<img alt="image" src="https://github.com/user-attachments/assets/12dedbe9-9fef-4d99-b89f-c205c4218ca7" />
 
 - https://www.amazon.com/Bluetooth-Cancelling-Wireless-Earpiece-Compatible/dp/B0C5F137Q2
 - Works with any Bluetooth headphones
+
+<img alt="image" src="https://github.com/user-attachments/assets/2f602673-82f7-4ec6-82b0-399612089f29" />
+
+- https://www.amazon.com/Talkies-Wireless-Earpiece-Cancelling-GM-15Pro/dp/B0GFWG4Z96
