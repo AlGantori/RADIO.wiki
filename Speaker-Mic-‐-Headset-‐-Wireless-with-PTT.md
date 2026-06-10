@@ -1,4 +1,6 @@
 
+# Headset
+
 ***
 # Open Ear - Bone Conduction
 
@@ -21,6 +23,8 @@
 - https://www.amazon.com/dp/B0FNBFZ74X
 
 
+# Earpiece
+
 
 <img alt="image" src="https://github.com/user-attachments/assets/12dedbe9-9fef-4d99-b89f-c205c4218ca7" />
 
@@ -30,4 +34,11 @@
 <img alt="image" src="https://github.com/user-attachments/assets/2f602673-82f7-4ec6-82b0-399612089f29" />
 
 - https://www.amazon.com/Talkies-Wireless-Earpiece-Cancelling-GM-15Pro/dp/B0GFWG4Z96
+
+
+## SAMCOM 
+
+<img alt="image" src="https://github.com/user-attachments/assets/b9cfa720-0bf8-4717-82bc-6f77d8d8d168" />
+
+- https://www.amazon.com/SAMCOM-Wireless-Earpiece-Hands-Free-Microphone/dp/B0D6BN9FWV
 
