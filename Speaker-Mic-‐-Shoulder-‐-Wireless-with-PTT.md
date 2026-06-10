@@ -43,3 +43,37 @@
 - https://www.youtube.com/shorts/FXXS5tsMZ6g
 - https://www.youtube.com/watch?v=IxlEqL42r7Q
 
+
+| Title | Video Link | Thumbnail Link |
+| :--- | :--- | :--- |
+| Abbree Bluetooth Wireless Speaker Microphone | [Link](https://www.youtube.com/watch?v=FOAlqabMxY0) | [Thumbnail](https://i.ytimg.com/vi/FOAlqabMxY0/maxresdefault.jpg) |
+| ABBREE Bluetooth Wireless Speaker Microphone Review Part 2 | [Link](https://www.youtube.com/watch?v=0eLXJfNuCB0) | [Thumbnail](https://i.ytimg.com/vi/0eLXJfNuCB0/maxresdefault.jpg) |
+| The $35 Wireless Mic CHANGES The Game for HAM Radio! | [Link](https://www.youtube.com/watch?v=XSts06YTaLo) | [Thumbnail](https://i.ytimg.com/vi/XSts06YTaLo/maxresdefault.jpg) |
+| The Abree Bluetooth Microphone, A brilliant Accessory For You Ham Radio | [Link](https://www.youtube.com/watch?v=-pXbNJrYffI) | [Thumbnail](https://i.ytimg.com/vi/-pXbNJrYffI/maxresdefault.jpg) |
+| Abbree - Bluetooth Mic & Adaoter | [Link](https://www.youtube.com/shorts/FXXS5tsMZ6g) | [Thumbnail](https://i.ytimg.com/vi/FXXS5tsMZ6g/maxresdefault.jpg) |
+| Abbree Wireless Speaker Mic for Baofeng and Tidradio | [Link](https://www.youtube.com/watch?v=IxlEqL42r7Q) | [Thumbnail](https://i.ytimg.com/vi/IxlEqL42r7Q/maxresdefault.jpg) |
+
+
+Abbree Bluetooth Wireless Speaker Microphone
+https://www.youtube.com/watch?v=FOAlqabMxY0
+Largest Thumbnail: https://i.ytimg.com/vi/FOAlqabMxY0/maxresdefault.jpg
+
+ABBREE Bluetooth Wireless Speaker Microphone Review Part 2
+https://www.youtube.com/watch?v=0eLXJfNuCB0
+Largest Thumbnail: https://i.ytimg.com/vi/0eLXJfNuCB0/maxresdefault.jpg
+
+The $35 Wireless Mic CHANGES The Game for HAM Radio!
+https://www.youtube.com/watch?v=XSts06YTaLo
+Largest Thumbnail: https://i.ytimg.com/vi/XSts06YTaLo/maxresdefault.jpg
+
+The Abree Bluetooth Microphone, A brilliant Accessory For You Ham Radio
+https://www.youtube.com/watch?v=-pXbNJrYffI
+Largest Thumbnail: https://i.ytimg.com/vi/-pXbNJrYffI/maxresdefault.jpg
+
+Abbree - Bluetooth Mic & Adaoter
+https://www.youtube.com/shorts/FXXS5tsMZ6g
+Largest Thumbnail: https://i.ytimg.com/vi/FXXS5tsMZ6g/maxresdefault.jpg
+
+Abbree Wireless Speaker Mic for Baofeng and Tidradio
+https://www.youtube.com/watch?v=IxlEqL42r7Q
+Largest Thumbnail: https://i.ytimg.com/vi/IxlEqL42r7Q/maxresdefault.jpg
