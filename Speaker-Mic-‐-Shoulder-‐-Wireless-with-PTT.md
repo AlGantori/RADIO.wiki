@@ -27,6 +27,9 @@
 
 ![617KntBYclL _AC_SL1200_](https://github.com/user-attachments/assets/84a2fafe-b2a8-44b7-9052-4cd3b71b5b60)
 
+<img alt="image" src="https://github.com/user-attachments/assets/2c504f92-c9f6-45d6-b89b-9844b7e7dfc0" />
+
+
 - https://www.amazon.com/dp/B0D9QLQNDY
 - Not water resistant :(
 
