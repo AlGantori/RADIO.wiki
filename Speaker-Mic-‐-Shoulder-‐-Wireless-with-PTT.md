@@ -32,9 +32,4 @@
 
 ***
 
-## SAMCOM 
-
-<img alt="image" src="https://github.com/user-attachments/assets/b9cfa720-0bf8-4717-82bc-6f77d8d8d168" />
-
-- https://www.amazon.com/SAMCOM-Wireless-Earpiece-Hands-Free-Microphone/dp/B0D6BN9FWV
 
