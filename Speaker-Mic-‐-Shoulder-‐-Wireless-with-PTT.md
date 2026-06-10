@@ -46,7 +46,9 @@
 
 
 ## Abbree Bluetooth Wireless Speaker Microphone
+
 - https://www.youtube.com/watch?v=FOAlqabMxY0
+
 ![image](https://i.ytimg.com/vi/FOAlqabMxY0/maxresdefault.jpg) 
 
 ABBREE Bluetooth Wireless Speaker Microphone Review Part 2
@@ -69,31 +71,25 @@ Abbree Wireless Speaker Mic for Baofeng and Tidradio
 https://www.youtube.com/watch?v=IxlEqL42r7Q
 Largest Thumbnail: https://i.ytimg.com/vi/IxlEqL42r7Q/maxresdefault.jpg
 
-
 ## Abbree Bluetooth Wireless Speaker Microphone
 
 * [https://www.youtube.com/watch?v=FOAlqabMxY0](https://www.youtube.com/watch?v=FOAlqabMxY0)
-
 
 ## ABBREE Bluetooth Wireless Speaker Microphone Review Part 2
 
 * https://www.youtube.com/watch?v=0eLXJfNuCB0
 
-
 ## The $35 Wireless Mic CHANGES The Game for HAM Radio!
 
 * [https://www.youtube.com/watch?v=XSts06YTaLo](https://www.youtube.com/watch?v=XSts06YTaLo)
-
 
 ## The Abree Bluetooth Microphone, A brilliant Accessory For You Ham Radio
 
 * [https://www.youtube.com/watch?v=-pXbNJrYffI](https://www.youtube.com/watch?v=-pXbNJrYffI)
 
-
 ## Abbree - Bluetooth Mic & Adaoter
 
 * [https://www.youtube.com/shorts/FXXS5tsMZ6g](https://www.youtube.com/shorts/FXXS5tsMZ6g)
-
 
 ## Abbree Wireless Speaker Mic for Baofeng and Tidradio
 
