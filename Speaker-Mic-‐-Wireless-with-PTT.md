@@ -2,6 +2,9 @@
 - Freedom of your hands: not having to grab the radio to talk
 - Clarity of the audio received/transmitted so you don't have to repeat transmissions.
 
+# Requirements
+- Bluetooth so it can be paired with any BT headset
+- PTT button
 
 ## BTECH
 <img alt="image" src="https://github.com/user-attachments/assets/17cfa6e3-142c-4392-9cc0-6c70d8d01706" />
@@ -59,3 +62,9 @@
 <img alt="image" src="https://github.com/user-attachments/assets/f760b3a2-4c94-4b9e-9a59-0dc97978dcc2" />
 
 - https://www.amazon.com/Military-Adjustable-Receiver-Surveillance-Accessories/dp/B09Y8PRMQF
+
+
+<img width="1592" height="1262" alt="image" src="https://github.com/user-attachments/assets/12dedbe9-9fef-4d99-b89f-c205c4218ca7" />
+
+- https://www.amazon.com/Bluetooth-Cancelling-Wireless-Earpiece-Compatible/dp/B0C5F137Q2
+- Works with any Bluetooth headphones
