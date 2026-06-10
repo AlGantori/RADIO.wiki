@@ -35,4 +35,8 @@
 
 ***
 
+# Videos
+- https://www.youtube.com/shorts/FXXS5tsMZ6g
+- https://www.youtube.com/watch?v=IxlEqL42r7Q
+
 
