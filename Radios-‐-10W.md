@@ -1,5 +1,5 @@
 
-<img width="1184" height="1075" alt="image" src="https://github.com/user-attachments/assets/2258fef4-ccc3-40a9-aa46-ff2b783cc7f5" />
+<img alt="image" src="https://github.com/user-attachments/assets/2258fef4-ccc3-40a9-aa46-ff2b783cc7f5" />
 
 - https://www.amazon.com/TIDRADIO-TD-H9-Bluetooth-Programming-Multi-Band/dp/B0GRVFZHLV
 
