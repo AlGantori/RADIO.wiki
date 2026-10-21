@@ -6,6 +6,14 @@
 - Bluetooth so it can be paired with any BT headset
 - PTT button
 
+***
+
+## TIDRADIO
+
+<img  alt="image" src="https://github.com/user-attachments/assets/1df5f8e5-1684-483f-8e9e-1fd247f89eec" />
+
+- https://www.amazon.com/dp/B0GJ5YTX9P
+
 ## BTECH
 <img alt="image" src="https://github.com/user-attachments/assets/17cfa6e3-142c-4392-9cc0-6c70d8d01706" />
 
