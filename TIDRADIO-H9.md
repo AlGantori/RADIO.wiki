@@ -9,6 +9,13 @@
 ## Field Guide (independent)
 - https://qsl.net/aa4te/tdh9.html
 
+## Software
+Specified in the Amazoon listing :)
+- walkietalkiesoftware.com  BusHound@gmail.com PW:123456
+
+### CHIRP
+- https://archive.chirpmyradio.com/chirp_next/next-20261016/
+
 ## Programming
 
 
