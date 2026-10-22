@@ -5,3 +5,7 @@
 
 ## Programming
 
+
+## Connecting to BT Headset  ???
+
+## SMS How to ??
