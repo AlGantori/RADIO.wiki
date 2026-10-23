@@ -8,10 +8,18 @@
 
 ## Field Guide (independent)
 - https://qsl.net/aa4te/tdh9.html
+- This guide provide same link as email from tidradio
+   - https://cdn.shopify.com/s/files/1/0096/6479/0607/files/TIDRadioCPS__20260123_fec344f6-ffc1-48d4-9f23-6e9b21fa5569.zip?v=1774883474
 
 ## Software
 Specified in the Amazoon listing :)
 - walkietalkiesoftware.com  BusHound@gmail.com PW:123456
+
+### Provide via email tidradio.com
+TD-H3 Plus and H9 Programming Software
+26.01.23 Version:
+https://cdn.shopify.com/s/files/1/0096/6479/0607/files/TIDRadioCPS__20260123_fec344f6-ffc1-48d4-9f23-6e9b21fa5569.zip?v=1774883474
+
 
 ### CHIRP
 - https://archive.chirpmyradio.com/chirp_next/next-20261016/
