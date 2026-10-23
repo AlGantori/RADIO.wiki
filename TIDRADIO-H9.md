@@ -70,3 +70,42 @@ The H9 features a built-in Bluetooth module that supports both audio streaming/e
 
 ## SMS How to ??
 
+The TIDRADIO H9 supports text messaging in two distinct ways: **Direct Radio-to-Radio SMS Texting** (between two H9 or compatible TIDRADIO devices on the same frequency) and **APRS Texting/Messaging** (over amateur radio packet networks).
+
+---
+
+### Method 1: Direct Radio-to-Radio SMS Texting (Local)
+
+This allows you to send secure text messages directly between two H9 radios tuned to the exact same frequency without needing a repeater or internet connection.
+
+1. **Match Frequencies:** Ensure both radios are tuned to the same operating channel or simplex frequency.
+2. **Turn on SMS:**
+* Press **`MENU`** on your H9.
+* Navigate to the **SMS** settings menu and turn **SMS ON**.
+
+
+3. **Compose Your Message:**
+* Open the SMS menu interface to type your message.
+* **Tip for Typing:** Use the **`#` key** to toggle between input methods (numbers, lowercase, uppercase letters). Use the **`*` key** as a backspace.
+
+
+4. **Send:** Specify your target recipient or broadcast channel and send the text.
+* When a message is received, a small red dot will appear on the radio's SMS/Inbox icon. Go to your **Inbox** to read incoming texts.
+
+
+
+---
+
+### Method 2: APRS Texting & Position Reporting
+
+The H9 features an internal KISS-mode TNC and GPS for APRS (Automatic Packet Reporting System) functions.
+
+1. **Configure APRS Settings (Recommended for stability):**
+* Turn **GPS ON** so the radio has a location fix.
+* Set your Band A frequency to your local APRS frequency (e.g., `144.390 MHz` in the US).
+* In the menu under **APRS $\rightarrow$ Advanced Set**, ensure your settings match your local area requirements (and disable dual-watch or squelch if you are experiencing dropped incoming packets).
+
+
+2. **Using the Odmaster App:**
+* Connect your phone to the H9 via **Bluetooth BLE** using the **Odmaster App**.
+* The Odmaster app interface provides broader tools for managing station lists, interacting with APRS packet data, and composing text or position reports to transmit over the air via the radio's TNC.
